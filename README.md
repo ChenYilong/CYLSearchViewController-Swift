@@ -2,7 +2,7 @@
 
 Source mirror of [CYLSearchViewController](https://github.com/ChenYilong/CYLSearchViewController) for Swift Package Manager. It holds only `Package.swift`, `Sources/CYLSearchBar`, `Resources/CYLSearchViewController.bundle` and `LICENSE`, so a project that depends on it clones a few megabytes instead of the whole repository (Android, HarmonyOS, Flutter, React Native and the screenshot history stay in the source repository).
 
-Mirror of the branch `master` at `a80224e55dfaffd6cffaea4cfac50c54540b1e66`. Every commit here is a copy of a commit that exists in the source repository: send issues and pull requests there, never here. Synced by `scripts/sync-spm-mirror.sh` of the source repository.
+Mirror of the branch `master` at `c6b00dd1a947f0d0fdb8e7e9f83d0f614f276677`. Every commit here is a copy of a commit that exists in the source repository: send issues and pull requests there, never here. Synced by `scripts/sync-spm-mirror.sh` of the source repository.
 
 ```swift
 .package(url: "https://github.com/ChenYilong/CYLSearchViewController-Swift.git", from: "0.1.0")
